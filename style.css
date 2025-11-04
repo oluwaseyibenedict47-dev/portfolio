@@ -1,0 +1,275 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(images/porto.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* navbar starts here */
+.navbar{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   padding: 5px;
+   background-color: rgb(191, 233, 191);
+   border-bottom-left-radius: 30px;
+   position: fixed;
+   width: 100%;
+}
+
+.navbar img{
+    width: 500px;
+    height: 100px;
+}
+
+.list1 ul li{
+    list-style: none;
+    display: inline;
+}
+
+.list1 a{
+    text-decoration: none;
+    color: rgb(16, 48, 16);
+    margin-right: 50px;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.list1 a:hover{
+    color: rgb(2, 146, 127);
+}
+
+.navbutton button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(1, 58, 58);
+}
+
+.navbutton a{
+    text-decoration: none;
+    color: rgb(10, 189, 165);
+}
+/* navbar ends here */
+
+/* section1 starts here */
+.section1{
+    display: flex;
+    justify-content: space-around;
+    padding: 300px;
+}
+
+.aa h1{
+    color: rgb(2, 146, 127);
+    font-size: 50px;
+    font-weight: bolder;
+    width: 50%;
+}
+
+.aa p{
+    color: rgb(2, 146, 127);
+    font-size: 20px;
+    width: 50%;
+    font-weight: lighter;
+    margin-top: 20px;
+}
+
+.bait{
+    margin-top: 30px;
+    margin-left: 10px;
+}
+
+.bot{
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: none;
+    background-color: rgb(2, 146, 127);
+}
+
+.bot a{
+    text-decoration: none;
+    color: white;
+}
+
+.boot{
+    padding: 10px 20px;
+    border-radius: 30px;   
+    border: none; 
+    margin-left: 10px;
+}
+
+.boot a{
+    text-decoration: none;
+    color: rgb(10, 189, 165);
+}
+
+.bb img{
+    width: 350px;
+    height: 500px;
+}
+/* section1 ends here */
+
+/* section2 starts here */
+.section2{
+    padding: 2px 500px;
+    margin-bottom: 50px;
+    margin-top: -150px;
+}
+
+.section2 h1{
+    color: rgb(10, 189, 165);
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.main1{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px 50px;
+}
+
+.service{
+    padding: 50px;
+    background-color: rgb(2, 146, 127);
+    border-bottom-right-radius: 100px;
+}
+
+.service:hover{
+    transform: scale(1.05) translateY(-5px);
+    opacity: 1;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.service img{
+    width: 50px;
+    height: 50px;
+}
+
+.service p{
+    width: 50%;
+    margin-top: 10px;
+}
+/* section2 ends here */
+
+/* section3 starts here */
+.section3{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+
+.one{
+    margin-top: 100px;
+}
+
+.one p{
+    width: 250px;
+    color: rgb(10, 189, 165);
+    margin-top: 20px;
+}
+
+.one h1{
+    color: rgb(10, 189, 165);
+}
+/* section3 starts here */
+
+/* lastsection starts here */
+.lastsection{
+    padding: 20px;
+    background-color: rgb(191, 233, 191);
+    justify-content: center;
+    border-top-right-radius: 100px;
+}
+
+.lastsection img{
+    width: 20px;
+    height: 20px;
+}
+
+.lastsection ul li{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.lastsection a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.lastsection p{
+    margin-left: 750px;
+     font-size: 20px;
+    font-weight: bold;
+    width: 20%;
+    text-align: center;
+}
+
+.lastsection h2{
+    margin-left: 750px;
+}
+/* lastsection ends here */
+
+@media only screen and (max-width:850px) {
+    .body{
+    
+    }
+
+    .navbar ul li{
+        display: none;
+    }
+
+    .navbutton{
+        width: 100%;
+    }
+
+    .section1{
+        display: block;
+        padding: 50% 10%;
+    }
+
+    .section1 h1{
+        width: 400px;
+    }
+
+    .section1 p{
+        width: 100%;
+    }
+
+    .section2{
+        padding: 0% 10%;
+    }
+
+    .main1{
+        display: block;
+    }
+
+    .service{
+        margin-bottom: 20px;
+    }
+
+    .section3{
+        display: block;
+        padding: 5% 10%;
+    }
+
+    .two img{
+        width: 250px;
+        height: 250px;
+        margin-top: 20px;
+    }
+
+    .lastsection{
+        padding: 0%;
+    }
+}
